@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- Fixed: the module could not be installed from a git clone or from GitHub's "Download ZIP", because those copies have no `vendor/` folder. It now loads its classes itself when that folder is missing.
+- Tested on PrestaShop 9.2.2
+
 ## 1.1.1
 
 - The author banner on the settings page links to all my free PrestaShop 9 modules and themes on GitHub. No functional changes.

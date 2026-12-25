@@ -58,7 +58,7 @@ AI rewriting of your product text, visibility scores, AI rank tracking, FAQ gene
 
 ## Requirements
 
-PrestaShop 9.0+, PHP 8.1+. Tested on 9.0.0, 9.1.4 and 9.2.0, with Hummingbird and Classic.
+PrestaShop 9.0+, PHP 8.1+. Tested on 9.0.0, 9.1.4, 9.2.0 and 9.2.2, with Hummingbird and Classic.
 
 ## Development
 
